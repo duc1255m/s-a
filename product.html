@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản Phẩm - MilkStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="product.css">
+</head>
+<body>
+        <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🥛</span>
+                <span>MilkStore</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Trang chủ</a></li>
+                    <li><a href="product.html">Sản phẩm</a></li>
+                    <li><a href="help.html">Giới thiệu</a></li>
+                    <li><a href="contact.html">Liên hệ</a></li>
+                </ul>
+                <button class="login-btn">Đăng nhập</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Sản Phẩm</h1>
+        <p>Khám phá bộ sưu tập sản phẩm sữa chất lượng cao của chúng tôi</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar" id="filterSidebar">
+            <div class="filter-title">
+                🔍 Bộ Lọc Sản Phẩm
+                <button class="mobile-close" onclick="toggleMobileFilter()" style="display: none; margin-left: auto; background: none; border: none; font-size: 1.5rem; cursor: pointer;">×</button>
+            </div>
+
+            <div class="filter-group">
+                <h3>Danh Mục</h3>
+                <div class="filter-option">
+                    <input type="checkbox" id="milk" name="category" value="milk" onchange="filterProducts()">
+                    <label for="milk">Sữa Tươi</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="yogurt" name="category" value="yogurt" onchange="filterProducts()">
+                    <label for="yogurt">Sữa Chua</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="condensed" name="category" value="condensed" onchange="filterProducts()">
+                    <label for="condensed">Sữa Đặc</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="cheese" name="category" value="cheese" onchange="filterProducts()">
+                    <label for="cheese">Phô Mai</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="butter" name="category" value="butter" onchange="filterProducts()">
+                    <label for="butter">Bơ Sữa</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Thương Hiệu</h3>
+                <div class="filter-option">
+                    <input type="checkbox" id="milkstore" name="brand" value="milkstore" onchange="filterProducts()">
+                    <label for="milkstore">MilkStore</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="premium" name="brand" value="premium" onchange="filterProducts()">
+                    <label for="premium">Premium</label>
+                </div>
+                <div class="filter-option">
+                    <input type="checkbox" id="organic" name="brand" value="organic" onchange="filterProducts()">
+                    <label for="organic">Organic</label>
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Khoảng Giá</h3>
+                <div class="price-range">
+                    <input type="number" class="price-input" id="minPrice" placeholder="Từ" onchange="filterProducts()">
+                    <span>-</span>
+                    <input type="number" class="price-input" id="maxPrice" placeholder="Đến" onchange="filterProducts()">
+                </div>
+            </div>
+
+            <div class="filter-group">
+                <h3>Đánh Giá</h3>
+                <div class="filter-option">
+                    <input type="radio" id="rating5" name="rating" value="5" onchange="filterProducts()">
+                    <label for="rating5">⭐⭐⭐⭐⭐ (5 sao)</label>
+                </div>
+                <div class="filter-option">
+                    <input type="radio" id="rating4" name="rating" value="4" onchange="filterProducts()">
+                    <label for="rating4">⭐⭐⭐⭐ (4 sao trở lên)</label>
+                </div>
+                <div class="filter-option">
+                    <input type="radio" id="rating3" name="rating" value="3" onchange="filterProducts()">
+                    <label for="rating3">⭐⭐⭐ (3 sao trở lên)</label>
+                </div>
+            </div>
+
+            <button class="clear-filters" onclick="clearAllFilters()">Xóa Tất Cả Bộ Lọc</button>
+        </aside>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <button class="mobile-filter-toggle" onclick="toggleMobileFilter()">🔍 Bộ Lọc</button>
+            
+            <div class="products-header">
+                <div class="search-bar">
+                    <input type="text" class="search-input" id="searchInput" placeholder="Tìm kiếm sản phẩm..." onkeyup="searchProducts()">
+                    <button class="search-btn" onclick="searchProducts()">Tìm</button>
+                </div>
+                <select class="sort-select" id="sortSelect" onchange="sortProducts()">
+                    <option value="default">Sắp xếp theo</option>
+                    <option value="name-asc">Tên A-Z</option>
+                    <option value="name-desc">Tên Z-A</option>
+                    <option value="price-asc">Giá thấp đến cao</option>
+                    <option value="price-desc">Giá cao đến thấp</option>
+                    <option value="rating-desc">Đánh giá cao nhất</option>
+                </select>
+                <div class="products-count" id="productsCount">Hiển thị 12 sản phẩm</div>
+            </div>
+
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+
+            <div class="pagination" id="pagination">
+                <!-- Pagination will be dynamically loaded here -->
+            </div>
+        </section>
+    </main>
+      <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Về MilkStore</h3>
+                <p>MilkStore là đơn vị hàng đầu trong lĩnh vực cung cấp các sản phẩm sữa chất lượng cao, đảm bảo nguồn gốc rõ ràng và an toàn cho sức khỏe.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Liên Kết Nhanh</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#products">Sản phẩm</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p>📍 Địa chỉ: 123 Nguyễn Văn Linh, Quận 7, TP.HCM</p>
+                <p>📧 Email: contact@milkstore.vn</p>
+                <p>📞 Điện thoại: 0123 456 789</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 MilkStore. Bản quyền thuộc về MilkStore.</p>
+        </div>
+    </footer>
+<script src="product.js"></script>
+</body>
+</html>

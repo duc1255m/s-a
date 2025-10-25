@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MilkStore - Quản Lý Sữa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🥛</span>
+                <span>MilkStore</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul class="nav-links">
+                    <li><a href="login.html">Trang chủ</a></li>
+                    <li><a href="product2.html">Sản phẩm</a></li>
+                    <li><a href="help2.html">Giới thiệu</a></li>
+                    <li><a href="contact2.html">Liên hệ</a></li>
+                </ul>
+                <button class="login-btn" id="openLoginBtn">TÀI KHOẢN CỦA TÔI</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Carousel Banner -->
+    <section class="carousel" id="home">
+        <div class="carousel-container" id="carouselContainer">
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <h1>Sữa Tươi Nguyên Chất</h1>
+                        <p>Nguồn dinh dưỡng tuyệt vời cho cả gia đình. Chất lượng cao, giá cả hợp lý.</p>
+                    </div>
+                    <div class="slide-image">🥛</div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <h1>Sữa Chua Thơm Ngon</h1>
+                        <p>Hương vị tự nhiên, bổ dưỡng cho hệ tiêu hóa. Nhiều vị trái cây hấp dẫn.</p>
+                    </div>
+                    <div class="slide-image">🍶</div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <h1>Sữa Đặc Cao Cấp</h1>
+                        <p>Đậm đà, ngọt ngào, phù hợp cho mọi món ăn và đồ uống yêu thích.</p>
+                    </div>
+                    <div class="slide-image">🧃</div>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <div class="slide-content">
+                    <div class="slide-text">
+                        <h1>Phô Mai Dinh Dưỡng</h1>
+                        <p>Giàu protein và canxi, hoàn hảo cho bữa sáng và bữa phụ hàng ngày.</p>
+                    </div>
+                    <div class="slide-image">🧀</div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveSlide(-1)">‹</button>
+        <button class="carousel-btn next" onclick="moveSlide(1)">›</button>
+        <div class="carousel-dots" id="carouselDots"></div>
+    </section>
+
+    
+
+        <header>
+        <h1>MILKSTORE YOGURT & MILK</h1>
+    </header>
+
+    <section class="highlight">
+        <div class="product-card">
+            <h3>Khuyến mãi nổi bật</h3>
+            <img src="image/SỮA CHUA ĂN ÍT BÉO.jpg" alt="">
+            <p>Lốc Sữa Chua Ăn Ít Đường 100g</p>
+            <span class="price sale">24.735đ <del>29.100đ</del></span>
+        </div>
+        <div class="product-card">
+            <h3>Sản phẩm hot</h3>
+            <img src="image/SỮA CHUA NGẬY.png" alt="">
+            <p>Lốc Sữa Chua Kem Tự Nhiên 100g</p>
+            <span class="price">38.000đ</span>
+        </div>
+        <div class="product-card">
+            <h3>Sản phẩm mới</h3>
+            <img src="image/SỮA CHUA NGẬY.png" alt="">
+            <p>Lốc Sữa Chua Kem Tự Nhiên 100g</p>
+            <span class="price">38.000đ</span>
+        </div>
+    </section>
+
+    <section class="recommend">
+        <h2>Sản phẩm dành cho bạn</h2>
+        <div class="product-grid">
+            <div class="product">
+                <img src="image/THÙNG SỮA CHUA.png" alt="">
+                <p>Thùng 24 Lốc Sữa Chua Kem Tự Nhiên</p>
+                <span>456.000đ</span>
+            </div>
+            <div class="product">
+                <img src="image/SỮA CHUA TƯƠI.png" alt="">
+                <p>Lốc Sữa Chua Kem Tự Nhiên 100g</p>
+                <span>38.000đ</span>
+            </div>
+            <div class="product">
+                <img src="image/CÀ PHÊ.jpg" alt="">
+                <p>Hộp 10 Gói Cà Phê Hòa Tan</p>
+                <span>39.000đ</span>
+            </div>
+            <div class="product">
+                <img src="image/CHÁO.png" alt="">
+                <p>Cháo Tươi Sạch Từ Yến Mạch</p>
+                <span>45.000đ</span>
+            </div>
+            <div class="product">
+                <img src="image/TRÀ.png" alt="">
+                <p>Trà Tự Nhiên MILKSTORE TEA</p>
+                <span>7.840đ</span>
+            </div>
+        </div>
+        <button id="view-more">Xem thêm</button>
+    </section>
+
+    <section class="category">
+        <h2>Sữa tươi</h2>
+        <div class="product-grid">
+            <div class="product"><img src="image/SỮA TƯƠI.jpg"><p>Sữa Tươi Tiệt Trùng 1L</p><span>41.600đ</span></div>
+            <div class="product"><img src="image/THÙNG SỮA TƯỚI.png"><p>Thùng 12 Sữa Tươi 1L</p><span>499.200đ</span></div>
+            <div class="product"><img src="image/SỮA TƯƠI.jpg"><p>Sữa Tươi Tiệt Trùng Nguyên Chất 1L</p><span>41.600đ</span></div>
+            <div class="product"><img src="image/THÙNG SỮA.png"><p>Thùng 48 Sữa Tươi 220ml</p><span>436.800đ</span></div>
+        </div>
+    </section>
+
+    <section class="category">
+        <h2>Sữa chua tự nhiên</h2>
+        <div class="product-grid">
+            <div class="product"><img src="image/SỮA CHUA  NẾP.png"><p>Lốc Sữa Chua Nha Đam 100g</p><span>29.700đ</span></div>
+            <div class="product"><img src="image/SỮA CHUA ĂN ÍT BÉO.jpg"><p>Lốc Sữa Chua Kem 100g</p><span>38.000đ</span></div>
+            <div class="product"><img src="image/SỮA CHUA NGẬY.png"><p>Lốc Sữa Chua Nếp Cẩm 100g</p><span>32.000đ</span></div>
+            <div class="product"><img src="image/THÙNG SỮA CHUA.png"><p>Thùng 48 Lốc Sữa Chua Uống 180ml</p><span>299.200đ</span></div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <h2 class="section-title">Tin Tức Mới Nhất</h2>
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="news-image">🥛</div>
+                <div class="news-content">
+                    <h3 class="news-title">Ra Mắt Dòng Sữa Organic</h3>
+                    <p class="news-description">MilkStore tự hào giới thiệu dòng sữa hữu cơ mới, được sản xuất từ nguồn nguyên liệu sạch, không hóa chất.</p>
+                    <button class="read-more-btn">Xem thêm</button>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-image">🍶</div>
+                <div class="news-content">
+                    <h3 class="news-title">Khuyến Mãi Sữa Chua Tháng 1</h3>
+                    <p class="news-description">Giảm giá 20% cho tất cả các loại sữa chua trong tháng này. Cơ hội tuyệt vời để thưởng thức sản phẩm chất lượng.</p>
+                    <button class="read-more-btn">Xem thêm</button>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-image">🧃</div>
+                <div class="news-content">
+                    <h3 class="news-title">Lợi Ích Của Sữa Tươi</h3>
+                    <p class="news-description">Tìm hiểu về những lợi ích tuyệt vời của sữa tươi đối với sức khỏe và sự phát triển của trẻ em.</p>
+                    <button class="read-more-btn">Xem thêm</button>
+                </div>
+            </div>
+            <div class="news-card">
+                <div class="news-image">🧀</div>
+                <div class="news-content">
+                    <h3 class="news-title">Công Thức Món Ngon Từ Phô Mai</h3>
+                    <p class="news-description">Khám phá những công thức nấu ăn độc đáo và hấp dẫn sử dụng phô mai từ MilkStore.</p>
+                    <button class="read-more-btn">Xem thêm</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Về MilkStore</h3>
+                <p>MilkStore là đơn vị hàng đầu trong lĩnh vực cung cấp các sản phẩm sữa chất lượng cao, đảm bảo nguồn gốc rõ ràng và an toàn cho sức khỏe.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Liên Kết Nhanh</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#products">Sản phẩm</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p>📍 Địa chỉ: 123 Nguyễn Văn Linh, Quận 7, TP.HCM</p>
+                <p>📧 Email: contact@milkstore.vn</p>
+                <p>📞 Điện thoại: 0123 456 789</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 MilkStore. Bản quyền thuộc về MilkStore.</p>
+        </div>
+    </footer>
+
+    <script src="login.js"></script>
+</body>
+</html>

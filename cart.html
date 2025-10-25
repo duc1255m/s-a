@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - MilkStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="login.html" class="logo">
+                <span class="logo-icon">🥛</span>
+                <span>MilkStore</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul class="nav-links">
+                    <li><a href="login.html">Trang chủ</a></li>
+                    <li><a href="product2.html">Sản phẩm</a></li>
+                    <li><a href="help2.html">Giới thiệu</a></li>
+                    <li><a href="contact2.html">Liên hệ</a></li>
+                </ul>
+                <button class="login-btn" id="openLoginBtn">TÀI KHOẢN CỦA TÔI</button>
+            </nav>
+        </div>
+    </header>
+     <div class="cart-container">
+    <h2>GIỎ HÀNG</h2>
+
+    <div class="cart-content">
+      <!-- Danh sách sản phẩm -->
+      <div class="cart-items">
+        <div class="cart-item">
+          <img src="image/SỮA CHUA ĂN ÍT BÉO.jpg" alt="Sữa chua" class="cart-img">
+
+          <div class="cart-info">
+            <h3>Lốc Sữa Chua Ăn Ít Béo MILKSTORE YOGURT 100 g</h3>
+            <div class="cart-price">
+              <span class="current-price">24.735đ</span>
+              <span class="old-price">29.100đ</span>
+            </div>
+          </div>
+
+          <div class="cart-quantity">
+            <input type="number" value="1" min="1">
+          </div>
+
+          <div class="cart-total">
+            <span>24.735đ</span>
+          </div>
+
+          <button class="delete-btn">🗑</button>
+        </div>
+
+        <div class="cart-actions">
+          <button class="continue-btn" onclick="window.location.href='product.html'">TIẾP TỤC MUA SẮM</button>
+          <button class="update-btn">CẬP NHẬT GIỎ HÀNG</button>
+        </div>
+      </div>
+
+      <!-- Phần tóm tắt -->
+      <div class="cart-summary">
+        <h3>TÓM TẮT</h3>
+        <div class="summary-item">
+          <span>Tổng phụ</span>
+          <span>24.735 đ</span>
+        </div>
+        <div class="summary-item">
+          <span>THANH TOÁN</span>
+          <span>24.735 đ</span>
+        </div>
+        <div class="summary-total">
+          <span>TỔNG TIỀN</span>
+          <span class="total">24.735 đ</span>
+        </div>
+        <button class="checkout-btn" id="ck">THANH TOÁN</button>
+      </div>
+    </div>
+  </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Về MilkStore</h3>
+                <p>MilkStore là đơn vị hàng đầu trong lĩnh vực cung cấp các sản phẩm sữa chất lượng cao, đảm bảo nguồn gốc rõ ràng và an toàn cho sức khỏe.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Liên Kết Nhanh</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#products">Sản phẩm</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p>📍 Địa chỉ: 123 Đường Nguyễn Văn Linh, Quận 7, TP.HCM</p>
+                <p>📧 Email: contact@milkstore.vn</p>
+                <p>📞 Điện thoại: 0123 456 789</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 MilkStore. Bản quyền thuộc về MilkStore.</p>
+        </div>
+    </footer>
+    <script src="cart.js"></script>
+</body>
+</html>

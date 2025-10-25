@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - MilkStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="login.html" class="logo">
+                <span class="logo-icon">🥛</span>
+                <span>MilkStore</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul class="nav-links">
+                    <li><a href="login.html">Trang chủ</a></li>
+                    <li><a href="product2.html">Sản phẩm</a></li>
+                    <li><a href="help2.html">Giới thiệu</a></li>
+                    <li><a href="contact2.html">Liên hệ</a></li>
+                </ul>
+                <button class="login-btn" id="openLoginBtn">TÀI KHOẢN CỦA TÔI</button>
+            </nav>
+        </div>
+    </header>
+
+  <div class="checkout-container">
+    <!-- FORM GIAO HÀNG -->
+    <form class="checkout-form">
+      <h3>Thông tin giao hàng</h3>
+      <input type="text" placeholder="Nhập họ và tên" required>
+      <input type="tel" placeholder="Nhập số điện thoại" required>
+      <input type="email" placeholder="Nhập email (không bắt buộc)">
+      <input type="text" placeholder="Quốc gia" value="Vietnam" disabled>
+      <input type="text" placeholder="Địa chỉ, tên đường">
+      <input type="text" placeholder="Tỉnh/TP, Quận/Huyện, Phường/Xã">
+
+      <h3>Phương thức giao hàng</h3>
+      <input type="text" placeholder="Nhập địa chỉ để xem các phương thức giao hàng">
+
+      <h3>Phương thức thanh toán</h3>
+      <div class="payment-method">
+        <label><input type="radio" name="payment" checked> Thanh toán khi giao hàng</label>
+        <label><input type="radio" name="payment"> Chuyển khoản qua QR - BIDV</label>
+      </div>
+
+      <textarea placeholder="Ghi chú đơn hàng"></textarea>
+    </form>
+
+    <!-- TÓM TẮT ĐƠN HÀNG -->
+    <div class="checkout-summary">
+      <div class="cart-item">
+        <img src="image/SỮA CHUA ĂN ÍT BÉO.jpg" alt="Chè xoài đối mới">
+        <div>
+          <p class="product-name">Lốc Sữa Chua Ăn Ít Béo MILKSTORE YOGURT 100 g</p>
+          <div class="quantity-control">
+            <button type="button" onclick="changeQuantity(-1)">-</button>
+            <input id="quantity" type="text" value="1" readonly>
+            <button type="button" onclick="changeQuantity(1)">+</button>
+          </div>
+          <p class="product-price">24.000 ₫</p>
+        </div>
+      </div>
+
+      <div class="discount-code">
+        <label>Mã khuyến mãi</label><br>
+        <input type="text" placeholder="Nhập mã khuyến mãi">
+        <button type="button">Áp dụng</button>
+      </div>
+
+      <div class="order-summary">
+        <p>Tổng tiền hàng: <span id="subtotal">24.000 ₫</span></p>
+        <p>Phí vận chuyển: <strong>Miễn phí</strong></p>
+        <p class="total">Tổng thanh toán: <span id="total">24.000 ₫</span></p>
+      </div>
+
+      <button class="place-order">Đặt hàng</button>
+    </div>
+  </div>
+
+
+
+
+     <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Về MilkStore</h3>
+                <p>MilkStore là đơn vị hàng đầu trong lĩnh vực cung cấp các sản phẩm sữa chất lượng cao, đảm bảo nguồn gốc rõ ràng và an toàn cho sức khỏe.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Liên Kết Nhanh</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#products">Sản phẩm</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p>📍 Địa chỉ: 123 Đường Nguyễn Văn Linh, Quận 7, TP.HCM</p>
+                <p>📧 Email: contact@milkstore.vn</p>
+                <p>📞 Điện thoại: 0123 456 789</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 MilkStore. Bản quyền thuộc về MilkStore.</p>
+        </div>
+    </footer>
+    <script src="checkout.js"></script>
+</body>

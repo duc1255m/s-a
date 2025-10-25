@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liên Hệ - MilkStore</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="login.html" class="logo">
+                <span class="logo-icon">🥛</span>
+                <span>MilkStore</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav id="nav">
+                <ul class="nav-links">
+                    <li><a href="login.html">Trang chủ</a></li>
+                    <li><a href="product2.html">Sản phẩm</a></li>
+                    <li><a href="help2.html">Giới thiệu</a></li>
+                    <li><a href="contact2.html">Liên hệ</a></li>
+                </ul>
+                <button class="login-btn" id="openLoginBtn">TÀI KHOẢN CỦA TÔI</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Liên Hệ</h1>
+        <p>Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ bạn</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="contact-content">
+        <!-- Contact Info Cards -->
+        <section class="contact-info">
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Địa Chỉ</h3>
+                <p>123 Đường Nguyễn Văn Linh</p>
+                <p>Quận 7, TP. Hồ Chí Minh</p>
+                <p>Việt Nam</p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📞</div>
+                <h3>Điện Thoại</h3>
+                <p>Hotline: <a href="tel:0123456789">0123 456 789</a></p>
+                <p>Tư vấn: <a href="tel:0987654321">0987 654 321</a></p>
+                <p>Khiếu nại: <a href="tel:1800123456">1800 123 456</a></p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📧</div>
+                <h3>Email</h3>
+                <p>Tổng đài: <a href="mailto:contact@milkstore.vn">contact@milkstore.vn</a></p>
+                <p>Hỗ trợ: <a href="mailto:support@milkstore.vn">support@milkstore.vn</a></p>
+                <p>Hợp tác: <a href="mailto:partner@milkstore.vn">partner@milkstore.vn</a></p>
+            </div>
+        </section>
+
+        <!-- Contact Form & Map -->
+        <section class="contact-main">
+            <div class="contact-form">
+                <h2 class="form-title">Gửi Tin Nhắn</h2>
+                <div class="success-message" id="successMessage">
+                    Cảm ơn bạn đã liên hệ! Chúng tôi sẽ phản hồi trong vòng 24 giờ.
+                </div>
+                <form id="contactForm" onsubmit="submitForm(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="firstName">Họ *</label>
+                            <input type="text" id="firstName" name="firstName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Tên *</label>
+                            <input type="text" id="lastName" name="lastName" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Số điện thoại</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Chủ đề *</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Chọn chủ đề</option>
+                            <option value="product">Thông tin sản phẩm</option>
+                            <option value="order">Đặt hàng</option>
+                            <option value="complaint">Khiếu nại</option>
+                            <option value="partnership">Hợp tác kinh doanh</option>
+                            <option value="other">Khác</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Tin nhắn *</label>
+                        <textarea id="message" name="message" placeholder="Nhập nội dung tin nhắn của bạn..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Gửi Tin Nhắn</button>
+                </form>
+            </div>
+
+           <div class="map-section">
+    <h2 class="map-title">Vị Trí Của Chúng Tôi</h2>
+    <div class="map-container">
+        <!-- Nhúng Google Maps thật -->
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.807639533074!2d106.70557317480564!3d10.752195159680928!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f3c9b5e8d3f%3A0x38b0e6a94260db71!2zMTIzIMSQLiBOZ3V54buFbiBWxINuIExpbmgsIFF14bqtbiA3LCBUUC5IQ00!5e0!3m2!1svi!2svi!4v1735123456789!5m2!1svi!2svi"
+            width="100%"
+            height="400"
+            style="border:0; border-radius: 12px;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+        <div class="map-text">
+            <strong>MilkStore Headquarters</strong><br>
+            123 Đường Nguyễn Văn Linh, Quận 7<br>
+            TP. Hồ Chí Minh, Việt Nam
+        </div>
+    </div>
+</div>
+
+        </section>
+
+        <!-- Business Hours -->
+        <section class="business-hours">
+            <h2 class="hours-title">Giờ Làm Việc</h2>
+            <div class="hours-grid">
+                <div class="hours-item">
+                    <div class="hours-day">Thứ 2 - Thứ 6</div>
+                    <div class="hours-time">8:00 - 18:00</div>
+                </div>
+                <div class="hours-item">
+                    <div class="hours-day">Thứ 7</div>
+                    <div class="hours-time">8:00 - 17:00</div>
+                </div>
+                <div class="hours-item">
+                    <div class="hours-day">Chủ Nhật</div>
+                    <div class="hours-time">9:00 - 16:00</div>
+                </div>
+                <div class="hours-item">
+                    <div class="hours-day">Hotline 24/7</div>
+                    <div class="hours-time">Luôn sẵn sàng</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <h2 class="faq-title">Câu Hỏi Thường Gặp</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Làm thế nào để đặt hàng?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Bạn có thể đặt hàng qua website, hotline 0123 456 789, hoặc trực tiếp tại các cửa hàng MilkStore. Chúng tôi hỗ trợ giao hàng tận nơi trong vòng 24 giờ.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Chính sách đổi trả như thế nào?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Chúng tôi chấp nhận đổi trả trong vòng 7 ngày kể từ ngày mua hàng với điều kiện sản phẩm còn nguyên vẹn, chưa sử dụng và có hóa đơn mua hàng.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Sản phẩm có được bảo quản như thế nào?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Tất cả sản phẩm sữa cần được bảo quản trong tủ lạnh ở nhiệt độ 2-8°C. Sản phẩm đã mở nắp nên sử dụng trong vòng 3-5 ngày.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Có chương trình khuyến mãi nào không?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Chúng tôi thường xuyên có các chương trình khuyến mãi hấp dẫn. Đăng ký nhận tin để không bỏ lỡ các ưu đãi đặc biệt!
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        Làm thế nào để trở thành đại lý?
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        Vui lòng liên hệ qua email partner@milkstore.vn hoặc hotline để được tư vấn chi tiết về chương trình đại lý và các điều kiện hợp tác.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Về MilkStore</h3>
+                <p>MilkStore là đơn vị hàng đầu trong lĩnh vực cung cấp các sản phẩm sữa chất lượng cao, đảm bảo nguồn gốc rõ ràng và an toàn cho sức khỏe.</p>
+            </div>
+            <div class="footer-column">
+                <h3>Liên Kết Nhanh</h3>
+                <a href="#home">Trang chủ</a>
+                <a href="#products">Sản phẩm</a>
+                <a href="#about">Giới thiệu</a>
+                <a href="#contact">Liên hệ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Thông Tin Liên Hệ</h3>
+                <p>📍 Địa chỉ: 123 Đường Nguyễn Văn Linh, Quận 7, TP.HCM</p>
+                <p>📧 Email: contact@milkstore.vn</p>
+                <p>📞 Điện thoại: 0123 456 789</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 MilkStore. Bản quyền thuộc về MilkStore.</p>
+        </div>
+    </footer>
+    <script src="contact2.js"></script>
+</body>
